@@ -1,0 +1,61 @@
+{
+  "feasible": true,
+  "placements": {
+    "fridge": {
+      "center": [
+        6446.74,
+        32100.29
+      ],
+      "angle": 0
+    },
+    "iceMaker": {
+      "center": [
+        6686.74,
+        30980.29
+      ],
+      "angle": 0
+    },
+    "shelf-1": {
+      "center": [
+        6611.83,
+        28952.02
+      ],
+      "angle": 0
+    },
+    "shelf-2": {
+      "center": [
+        6611.74,
+        30010.29
+      ],
+      "angle": 90
+    },
+    "shelf-3": {
+      "center": [
+        5658.12,
+        29923.0
+      ],
+      "angle": 90
+    },
+    "overShelf-1": {
+      "center": [
+        5247.2,
+        30637.95
+      ],
+      "angle": 90
+    },
+    "overShelf-2": {
+      "center": [
+        5069.65,
+        31263.23
+      ],
+      "angle": 90
+    },
+    "overShelf-3": {
+      "center": [
+        4892.1,
+        31888.51
+      ],
+      "angle": 90
+    }
+  }
+}
